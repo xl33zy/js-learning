@@ -1,0 +1,6 @@
+#1 JavaScript tutorial for beginners 🌐
+#2 Variables 📦
+#3 Arithmetic operators ➕
+#4 Accept user input 💬
+#5 Type conversion 💱
+#6 Constants 🚫
